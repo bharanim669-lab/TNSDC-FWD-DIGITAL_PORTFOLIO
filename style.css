@@ -1,0 +1,202 @@
+body {
+  background: radial-gradient(circle at top left, #0f0c29, #302b63, #24243e);
+  font-family: 'Poppins', sans-serif;
+  margin: 0;
+  padding: 0;
+  color: #fff;
+}
+
+/* Neon Animations */
+@keyframes neon-blue {
+  0%, 100% { box-shadow: 0 0 10px #0ff, 0 0 20px cyan, inset 0 0 10px #0ff; }
+  50% { box-shadow: 0 0 25px #0ff, 0 0 50px cyan, inset 0 0 20px #0ff; }
+}
+
+@keyframes neon-pink {
+  0%, 100% { box-shadow: 0 0 10px #f0f, 0 0 20px magenta, inset 0 0 10px #f0f; }
+  50% { box-shadow: 0 0 25px #f0f, 0 0 50px magenta, inset 0 0 20px #f0f; }
+}
+
+@keyframes neon-yellow {
+  0%, 100% { box-shadow: 0 0 10px #ff0, 0 0 20px yellow, inset 0 0 10px #ff0; }
+  50% { box-shadow: 0 0 25px #ff0, 0 0 50px yellow, inset 0 0 20px #ff0; }
+}
+
+@keyframes neon-green {
+  0%, 100% { box-shadow: 0 0 10px #0f0, 0 0 20px lime, inset 0 0 10px #0f0; }
+  50% { box-shadow: 0 0 25px #0f0, 0 0 50px lime, inset 0 0 20px #0f0; }
+}
+
+/* Container */
+.container {
+  max-width: 900px;
+  margin: 40px auto;
+  background: rgba(0, 0, 0, 0.6);
+  border-radius: 24px;
+  border: 2px solid #0ff;
+  padding: 40px;
+  color: #eee;
+  animation: neon-blue 2s infinite;
+}
+
+header {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.profile-photo {
+  width: 160px;
+  height: 160px;
+  border-radius: 50%;
+  overflow: hidden;
+  margin: 0 auto 20px;
+  border: 3px solid #0ff;
+  animation: neon-blue 2s infinite;
+}
+
+.profile-photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 50%;
+}
+
+h1 {
+  font-size: 2.8em;
+  margin: 10px 0;
+  color: #0ff;
+  text-shadow: 0 0 8px #0ff, 0 0 16px #0ff, 0 0 32px cyan;
+}
+
+.tagline {
+  font-style: italic;
+  font-size: 1.2em;
+  color: #f0f;
+  text-shadow: 0 0 6px #f0f, 0 0 12px #f0f;
+}
+
+section {
+  margin: 36px 0;
+  padding: 20px;
+  border-radius: 16px;
+}
+
+h2 {
+  font-size: 1.6em;
+  margin-bottom: 16px;
+}
+
+/* About */
+#about {
+  border: 2px solid #0ff;
+  animation: neon-blue 2s infinite;
+}
+#about h2 {
+  color: #0ff;
+  text-shadow: 0 0 6px #0ff, 0 0 14px cyan;
+}
+
+/* Skills */
+#skills {
+  border: 2px solid #0f0;
+  animation: neon-green 2s infinite;
+}
+#skills h2 {
+  color: #0f0;
+  text-shadow: 0 0 6px #0f0, 0 0 14px lime;
+}
+
+ul.skills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  padding: 0;
+  margin: 0;
+}
+ul.skills li {
+  list-style: none;
+  padding: 8px 18px;
+  border-radius: 12px;
+  font-weight: 600;
+}
+
+.blue-skill { border: 2px solid #0ff; color: #0ff; animation: neon-blue 2s infinite; }
+.pink-skill { border: 2px solid #f0f; color: #f0f; animation: neon-pink 2s infinite; }
+.yellow-skill { border: 2px solid #ff0; color: #ff0; animation: neon-yellow 2s infinite; }
+.green-skill { border: 2px solid #0f0; color: #0f0; animation: neon-green 2s infinite; }
+
+/* Projects */
+#projects {
+  border: 2px solid #f0f;
+  animation: neon-pink 2s infinite;
+}
+#projects h2 {
+  color: #f0f;
+  text-shadow: 0 0 6px #f0f, 0 0 14px magenta;
+}
+.projects-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+}
+.project-card {
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 16px;
+  padding: 18px;
+  border: 2px solid #f0f;
+  animation: neon-pink 2s infinite;
+}
+.add-project {
+  margin-top: 20px;
+  padding: 12px 20px;
+  font-size: 1em;
+  border-radius: 10px;
+  border: 2px solid #0ff;
+  background: transparent;
+  color: #0ff;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+  animation: neon-blue 2s infinite;
+}
+.add-project:hover {
+  background: #0ff;
+  color: #000;
+}
+
+/* Contact */
+#contact {
+  border: 2px solid #ff0;
+  animation: neon-yellow 2s infinite;
+}
+#contact h2 {
+  color: #ff0;
+  text-shadow: 0 0 6px #ff0, 0 0 14px yellow;
+}
+ul.contact-list {
+  list-style: none;
+  padding: 0;
+}
+ul.contact-list li {
+  padding: 10px 14px;
+  margin-bottom: 12px;
+  border: 2px solid #ff0;
+  border-radius: 10px;
+  font-weight: 500;
+  color: #ff0;
+  animation: neon-yellow 2s infinite;
+}
+ul.contact-list a {
+  color: #ff0;
+  text-decoration: none;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  margin-top: 40px;
+  padding: 22px;
+  color: #0ff;
+  border-top: 2px solid #0ff;
+  animation: neon-blue 2s infinite;
+}
